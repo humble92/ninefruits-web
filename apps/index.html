@@ -55,9 +55,38 @@
                                 <span class="material-symbols-outlined text-gray-400 group-hover:text-primary text-[20px]">smartphone</span>
                                 <p class="text-gray-300 group-hover:text-white text-sm font-medium leading-normal">Mobile</p>
                             </button>
+                            <button data-filter="desktop" class="filter-btn flex h-10 items-center justify-center gap-x-2 rounded-full bg-surface-dark border border-border-dark hover:border-primary/50 hover:bg-[#1c3829] pl-4 pr-5 transition-colors group">
+                                <span class="material-symbols-outlined text-gray-400 group-hover:text-primary text-[20px]">desktop_windows</span>
+                                <p class="text-gray-300 group-hover:text-white text-sm font-medium leading-normal">Desktop</p>
+                            </button>
                         </div>
                     </section>
                     <section id="apps-grid" class="grid grid-cols-1 md:grid-cols-2 gap-6 pb-20">
+                        <article data-category="desktop" class="app-card group flex flex-col bg-surface-dark rounded-2xl border border-border-dark overflow-hidden hover:border-primary/40 transition-all duration-300 hover:shadow-xl hover:shadow-black/20">
+                            <a class="block w-full relative aspect-video bg-[#f6f7f9] bg-cover bg-top overflow-hidden" href="/apps/verbatim-studio.html" style="background-image: url('/img/apps/verbatim/workbench.png');">
+                                <div class="absolute inset-0 bg-black/15 group-hover:bg-transparent transition-all"></div>
+                                <div class="absolute top-3 left-3 bg-primary text-background-dark text-[10px] font-bold px-2 py-1 rounded uppercase tracking-wide">Live</div>
+                                <div class="absolute top-3 right-3 bg-black/60 backdrop-blur-md text-white text-[10px] font-bold px-2 py-1 rounded border border-white/10 uppercase tracking-wide">Desktop</div>
+                            </a>
+                            <div class="p-5 flex flex-col gap-3 flex-1">
+                                <h2 class="text-white text-lg font-bold leading-normal group-hover:text-primary transition-colors">
+                                    <a href="/apps/verbatim-studio.html">Verbatim Studio</a>
+                                </h2>
+                                <p class="text-gray-400 text-sm font-body leading-relaxed">Cross-platform transcription &amp; speaker diarization QA workbench with offline MLX/WhisperX, BYOK APIs, and DOCX/PDF/TXT export.</p>
+                                <div class="flex flex-wrap gap-2">
+                                    <span class="text-xs font-medium px-2 py-1 rounded-md bg-white/5 text-gray-300">Electron</span>
+                                    <span class="text-xs font-medium px-2 py-1 rounded-md bg-white/5 text-gray-300">React</span>
+                                    <span class="text-xs font-medium px-2 py-1 rounded-md bg-white/5 text-gray-300">TypeScript</span>
+                                    <span class="text-xs font-medium px-2 py-1 rounded-md bg-white/5 text-gray-300">MLX / WhisperX</span>
+                                </div>
+                                <div class="mt-auto pt-4 flex items-center justify-between border-t border-border-dark/50">
+                                    <a class="text-sm font-bold text-white hover:text-primary transition-colors" href="/apps/verbatim-studio.html">View details</a>
+                                    <a class="text-gray-400 hover:text-primary transition-colors p-2 hover:bg-white/5 rounded-full" href="https://verbatim.ninefruits.work/" target="_blank" rel="noopener noreferrer" title="Open official site">
+                                        <span class="material-symbols-outlined text-[20px] block">open_in_new</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </article>
                         <article data-category="mobile" class="app-card group flex flex-col bg-surface-dark rounded-2xl border border-border-dark overflow-hidden hover:border-primary/40 transition-all duration-300 hover:shadow-xl hover:shadow-black/20">
                             <a class="block w-full relative aspect-video bg-cover bg-center overflow-hidden" href="/apps/photo-contest.html" style="background-image: url('/img/photo_contest.png');">
                                 <div class="absolute inset-0 bg-black/20 group-hover:bg-transparent transition-all"></div>
